@@ -1,23 +1,23 @@
 # Ottomon virtual test report
 
-97 of 97 checks pass. Run time 21 s.
+97 of 97 checks pass. Run time 67 s.
 
 
 ## mesh
 
 | check | result | measured |
 |---|---|---|
-| body_tub.stl | pass | watertight=True bodies=1 vol=38.37 cm3 size=84.0x79.8x30.9 mm |
+| body_tub.stl | pass | watertight=True bodies=1 vol=38.24 cm3 size=84.0x79.8x30.9 mm |
 | body_dome.stl | pass | watertight=True bodies=1 vol=19.78 cm3 size=83.7x79.0x57.0 mm |
 | leg_left.stl | pass | watertight=True bodies=1 vol=2.63 cm3 size=26.7x26.1x22.8 mm |
 | leg_right.stl | pass | watertight=True bodies=1 vol=2.63 cm3 size=26.7x26.1x22.8 mm |
-| foot_left.stl | pass | watertight=True bodies=1 vol=12.13 cm3 size=39.0x51.7x17.1 mm |
-| foot_right.stl | pass | watertight=True bodies=1 vol=12.13 cm3 size=39.0x51.7x17.1 mm |
+| foot_left.stl | pass | watertight=True bodies=1 vol=11.75 cm3 size=39.0x51.7x17.3 mm |
+| foot_right.stl | pass | watertight=True bodies=1 vol=11.75 cm3 size=39.0x51.7x17.3 mm |
 | ear_left.stl | pass | watertight=True bodies=1 vol=1.34 cm3 size=16.0x38.7x4.0 mm |
 | ear_right.stl | pass | watertight=True bodies=1 vol=1.34 cm3 size=16.0x38.7x4.0 mm |
 | tail.stl | pass | watertight=True bodies=1 vol=1.17 cm3 size=15.3x24.3x5.0 mm |
 | eye_inlay.stl | pass | watertight=True bodies=1 vol=0.08 cm3 size=11.7x16.5x0.6 mm |
-| fit_coupon.stl | pass | watertight=True bodies=1 vol=6.47 cm3 size=74.0x22.0x6.0 mm |
+| fit_coupon.stl | pass | watertight=True bodies=1 vol=6.43 cm3 size=74.0x22.0x6.0 mm |
 | carrier_xiao_esp32s3.stl | pass | watertight=True bodies=1 vol=0.93 cm3 size=29.0x24.0x4.0 mm |
 | carrier_esp32s3_zero.stl | pass | watertight=True bodies=1 vol=1.01 cm3 size=29.0x26.5x4.0 mm |
 
@@ -25,27 +25,27 @@
 
 | check | result | measured |
 |---|---|---|
-| nominal 22.8x12.2, side L | pass | seated overlap 0.000 mm3, worst overlap while lowering in 0.000 mm3, tab seat area 105 mm2 |
-| nominal 22.8x12.2, side R | pass | seated overlap 0.000 mm3, worst overlap while lowering in 0.000 mm3, tab seat area 105 mm2 |
-| largest 23.1x12.6, side L | pass | seated overlap 0.000 mm3, worst overlap while lowering in 0.000 mm3, tab seat area 112 mm2 |
-| largest 23.1x12.6, side R | pass | seated overlap 0.000 mm3, worst overlap while lowering in 0.000 mm3, tab seat area 112 mm2 |
-| smallest 22.2x11.8, side L | pass | seated overlap 0.000 mm3, worst overlap while lowering in 0.000 mm3, tab seat area 94 mm2 |
-| smallest 22.2x11.8, side R | pass | seated overlap 0.000 mm3, worst overlap while lowering in 0.000 mm3, tab seat area 94 mm2 |
+| nominal 22.8x12.2, side L | pass | seated overlap 0.000 mm3, worst overlap while lowering in 0.000 mm3, tab seat area 102 mm2 |
+| nominal 22.8x12.2, side R | pass | seated overlap 0.000 mm3, worst overlap while lowering in 0.000 mm3, tab seat area 102 mm2 |
+| largest 23.1x12.6, side L | pass | seated overlap 0.000 mm3, worst overlap while lowering in 0.000 mm3, tab seat area 109 mm2 |
+| largest 23.1x12.6, side R | pass | seated overlap 0.000 mm3, worst overlap while lowering in 0.000 mm3, tab seat area 109 mm2 |
+| smallest 22.2x11.8, side L | pass | seated overlap 0.000 mm3, worst overlap while lowering in 0.000 mm3, tab seat area 92 mm2 |
+| smallest 22.2x11.8, side R | pass | seated overlap 0.000 mm3, worst overlap while lowering in 0.000 mm3, tab seat area 92 mm2 |
 | gear boss stays inside the floor | pass | boss face 0.40 mm above the floor underside |
 
 ## foot servo
 
 | check | result | measured |
 |---|---|---|
-| nominal 22.8x12.2, side L | pass | seated overlap 0.000 mm3, worst overlap while sliding in 0.000 mm3, tab seat area 105 mm2 |
-| largest 23.1x12.6, side L | pass | seated overlap 0.000 mm3, worst overlap while sliding in 0.000 mm3, tab seat area 112 mm2 |
-| smallest 22.2x11.8, side L | pass | seated overlap 0.000 mm3, worst overlap while sliding in 0.000 mm3, tab seat area 94 mm2 |
+| nominal 22.8x12.2, side L | pass | seated overlap 0.000 mm3, worst overlap while sliding in 0.000 mm3, tab seat area 102 mm2 |
+| largest 23.1x12.6, side L | pass | seated overlap 0.000 mm3, worst overlap while sliding in 0.000 mm3, tab seat area 109 mm2 |
+| smallest 22.2x11.8, side L | pass | seated overlap 0.000 mm3, worst overlap while sliding in 0.000 mm3, tab seat area 92 mm2 |
 | cable leaves through the window, side L | pass | overlap with cable 0.000 mm3 |
-| nominal 22.8x12.2, side R | pass | seated overlap 0.000 mm3, worst overlap while sliding in 0.000 mm3, tab seat area 105 mm2 |
-| largest 23.1x12.6, side R | pass | seated overlap 0.000 mm3, worst overlap while sliding in 0.000 mm3, tab seat area 112 mm2 |
-| smallest 22.2x11.8, side R | pass | seated overlap 0.000 mm3, worst overlap while sliding in 0.000 mm3, tab seat area 94 mm2 |
+| nominal 22.8x12.2, side R | pass | seated overlap 0.000 mm3, worst overlap while sliding in 0.000 mm3, tab seat area 102 mm2 |
+| largest 23.1x12.6, side R | pass | seated overlap 0.000 mm3, worst overlap while sliding in 0.000 mm3, tab seat area 109 mm2 |
+| smallest 22.2x11.8, side R | pass | seated overlap 0.000 mm3, worst overlap while sliding in 0.000 mm3, tab seat area 92 mm2 |
 | cable leaves through the window, side R | pass | overlap with cable 0.000 mm3 |
-| tunnel roof and floor thickness | pass | roof 1.7 mm, floor 2.4 mm, bridge span 23.4 mm |
+| tunnel roof and floor thickness | pass | roof 1.7 mm, floor 2.4 mm, bridge span 23.6 mm |
 
 ## horn sockets
 
@@ -115,7 +115,7 @@
 | check | result | measured |
 |---|---|---|
 | ankle roll to +/-27.5 deg: foot never touches its own leg | pass | clear |
-| hip +/-30 deg x ankle +/-25 deg: leg and foot stay clear of the body | pass | closest approach 1.3 mm at hip -30, ankle 25 deg |
+| hip +/-30 deg x ankle +/-25 deg: leg and foot stay clear of the body | pass | closest approach 1.1 mm at hip -30, ankle 25 deg |
 | left and right legs never touch anywhere inside the firmware's limits | pass | 7480 allowed hip/ankle combinations swept; collisions: 0 ; closest approach over 1 mm |
 | limits are not looser than needed | pass | 2 of 3 poses just outside the limits collide |
 
@@ -123,13 +123,13 @@
 
 | check | result | measured |
 |---|---|---|
-| standing, with battery | pass | mass 157 g, centre of mass x=-0.0 y=-1.2 z=36.2 mm, 25.2 mm inside the footprint, tips at 35 deg |
-| standing, USB powered, no battery | pass | mass 142 g, centre of mass x=-0.0 y=-1.9 z=36.4 mm, 25.8 mm inside the footprint, tips at 35 deg |
+| standing, with battery | pass | mass 156 g, centre of mass x=-0.0 y=-1.2 z=36.3 mm, 25.2 mm inside the footprint, tips at 35 deg |
+| standing, USB powered, no battery | pass | mass 141 g, centre of mass x=-0.0 y=-1.9 z=36.6 mm, 25.8 mm inside the footprint, tips at 35 deg |
 | on one foot, ankles at 15 deg | pass | centre of mass 3.6 mm inside the stance sole, other foot 10.9 mm off the ground |
 | on one foot, ankles at 20 deg | pass | centre of mass 6.5 mm inside the stance sole, other foot 14.4 mm off the ground |
-| on one foot, ankles at 25 deg | pass | centre of mass 9.4 mm inside the stance sole, other foot 17.7 mm off the ground |
-| on one foot, ankles at 30 deg | pass | centre of mass 12.4 mm inside the stance sole, other foot 21.0 mm off the ground |
-| on one foot at 25 deg without a battery | pass | 9.5 mm inside the stance sole |
+| on one foot, ankles at 25 deg | pass | centre of mass 9.5 mm inside the stance sole, other foot 17.7 mm off the ground |
+| on one foot, ankles at 30 deg | pass | centre of mass 12.5 mm inside the stance sole, other foot 21.0 mm off the ground |
+| on one foot at 25 deg without a battery | pass | 9.6 mm inside the stance sole |
 
 ## walk
 
@@ -144,17 +144,17 @@
 
 | check | result | measured |
 |---|---|---|
-| body_tub | pass | bed contact 2568 mm2; flat ceilings: 3, longest bridge 11.5 mm, unsupported ledges: 0; widest sloped overhang beyond 52 deg: 0.0 mm |
+| body_tub | pass | bed contact 2553 mm2; flat ceilings: 5, longest bridge 11.5 mm, unsupported ledges: 0; widest sloped overhang beyond 52 deg: 0.0 mm |
 | body_dome | pass | bed contact 463 mm2; flat ceilings: 0, longest bridge 0.0 mm, unsupported ledges: 0; widest sloped overhang beyond 52 deg: 0.0 mm |
 | leg_left | pass | bed contact 497 mm2; flat ceilings: 1, longest bridge 1.8 mm, unsupported ledges: 0; widest sloped overhang beyond 52 deg: 0.0 mm |
 | leg_right | pass | bed contact 497 mm2; flat ceilings: 1, longest bridge 1.8 mm, unsupported ledges: 0; widest sloped overhang beyond 52 deg: 0.0 mm |
-| foot_left | pass | bed contact 1952 mm2; flat ceilings: 1, longest bridge 23.4 mm, unsupported ledges: 0; widest sloped overhang beyond 52 deg: 1.1 mm |
-| foot_right | pass | bed contact 1952 mm2; flat ceilings: 1, longest bridge 23.4 mm, unsupported ledges: 0; widest sloped overhang beyond 52 deg: 1.1 mm |
+| foot_left | pass | bed contact 1952 mm2; flat ceilings: 1, longest bridge 23.6 mm, unsupported ledges: 0; widest sloped overhang beyond 52 deg: 1.1 mm |
+| foot_right | pass | bed contact 1952 mm2; flat ceilings: 1, longest bridge 23.6 mm, unsupported ledges: 0; widest sloped overhang beyond 52 deg: 1.1 mm |
 | ear_left | pass | bed contact 385 mm2; flat ceilings: 0, longest bridge 0.0 mm, unsupported ledges: 0; widest sloped overhang beyond 52 deg: 0.0 mm |
 | ear_right | pass | bed contact 385 mm2; flat ceilings: 0, longest bridge 0.0 mm, unsupported ledges: 0; widest sloped overhang beyond 52 deg: 0.0 mm |
 | tail | pass | bed contact 244 mm2; flat ceilings: 0, longest bridge 0.0 mm, unsupported ledges: 0; widest sloped overhang beyond 52 deg: 0.0 mm |
 | eye_inlay | pass | bed contact 142 mm2; flat ceilings: 0, longest bridge 0.0 mm, unsupported ledges: 0; widest sloped overhang beyond 52 deg: 0.0 mm |
-| fit_coupon | pass | bed contact 1284 mm2; flat ceilings: 0, longest bridge 0.0 mm, unsupported ledges: 0; widest sloped overhang beyond 52 deg: 0.0 mm |
+| fit_coupon | pass | bed contact 1277 mm2; flat ceilings: 0, longest bridge 0.0 mm, unsupported ledges: 0; widest sloped overhang beyond 52 deg: 0.0 mm |
 | carrier_xiao_esp32s3 | pass | bed contact 502 mm2; flat ceilings: 0, longest bridge 0.0 mm, unsupported ledges: 0; widest sloped overhang beyond 52 deg: 0.0 mm |
 | carrier_esp32s3_zero | pass | bed contact 550 mm2; flat ceilings: 0, longest bridge 0.0 mm, unsupported ledges: 0; widest sloped overhang beyond 52 deg: 0.0 mm |
 
@@ -163,7 +163,7 @@
 | check | result | measured |
 |---|---|---|
 | the record is for the current STL files | pass | 13 files match |
-| every part slices without errors | pass | 13 parts, 98 g and 9.4 h in total (one copy of each) |
+| every part slices without errors | pass | 13 parts, 97 g and 9.3 h in total (one copy of each) |
 | no part needs support material | pass | automatic supports (anything flatter than 40 deg) add 0.0 g to every part |
 | slicer warnings | pass | only the known one: each foot has a 23 mm bridge over the servo tunnel, which has 0.3 mm of headroom to sag into |
 

@@ -2,7 +2,7 @@
  "body_dome": {
   "ok": true,
   "grams": 24.12,
-  "minutes": 102.4,
+  "minutes": 102.7,
   "layers": 285,
   "messages": [],
   "support_grams": 0.0,
@@ -10,12 +10,12 @@
  },
  "body_tub": {
   "ok": true,
-  "grams": 36.14,
-  "minutes": 206.3,
+  "grams": 36.06,
+  "minutes": 204.4,
   "layers": 154,
   "messages": [],
   "support_grams": 0.0,
-  "sha256": "b0e2745c9397a961940cb3c6f5ea85ee38ccbae7d9a05e9d0f29704c1f6da641"
+  "sha256": "ae7bcb5a693fab92754997099ea8d168ba3871d44d8d7ce6cf5bffc26b95cf38"
  },
  "carrier_esp32s3_zero": {
   "ok": true,
@@ -64,17 +64,17 @@
  },
  "fit_coupon": {
   "ok": true,
-  "grams": 5.52,
-  "minutes": 34.1,
+  "grams": 5.5,
+  "minutes": 34.0,
   "layers": 30,
   "messages": [],
   "support_grams": 0.0,
-  "sha256": "47a69c54d6d20c2e10572cc9d511df7f163d1f5aea80eb3898bd5fccc26815e1"
+  "sha256": "5d6978414a2da371e4f2b07986fe78e6bbb02b1d77814013b351035832fb09ee"
  },
  "foot_left": {
   "ok": true,
-  "grams": 10.38,
-  "minutes": 65.5,
+  "grams": 10.11,
+  "minutes": 65.2,
   "layers": 86,
   "messages": [
    "print warning: Detected print stability issues:",
@@ -83,12 +83,12 @@
    "Consider enabling supports."
   ],
   "support_grams": 0.0,
-  "sha256": "b09e7a60929e458c65c17294e2ff4e45c2b670fc1660cdaa2da420bd9112811f"
+  "sha256": "ed023a10bfc3d98e80014c4e64dbfb11293227973fa91550c315b1e83bcaea07"
  },
  "foot_right": {
   "ok": true,
-  "grams": 10.4,
-  "minutes": 65.4,
+  "grams": 10.11,
+  "minutes": 65.3,
   "layers": 86,
   "messages": [
    "print warning: Detected print stability issues:",
@@ -97,7 +97,7 @@
    "Consider enabling supports."
   ],
   "support_grams": 0.0,
-  "sha256": "1f340bd9e44939293746d70ebaee85c2ff09460b606f11dcbdad9e0d4778374b"
+  "sha256": "772f45003a12bc27e3a597dce7501dbda29165c4b4d566f731ffb3db26e4648b"
  },
  "leg_left": {
   "ok": true,

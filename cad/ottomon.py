@@ -36,8 +36,8 @@ HORN_W_HUB = 5.6
 HORN_W_TIP = 4.0
 
 # Fit clearances
-POCKET_L = 23.4    # takes 22.2 - 23.1 mm cases
-POCKET_W = 12.7    # takes 11.8 - 12.6 mm cases
+POCKET_L = 23.6    # takes 22.2 - 23.2 mm cases (SG90 and Feetech FS90)
+POCKET_W = 12.9    # takes 11.8 - 12.6 mm cases (SG90 and Feetech FS90)
 PILOT_D = 1.6      # for the servo's own 2 mm self-tapping screws
 HUB_HOLE_D = 7.4
 HORN_CLR = 0.25    # per side, arm in its channel
@@ -52,7 +52,7 @@ YB = -11.0                           # y of the foot servo's bottom face
 SEAT_Y = YB + SV_TAB_Z0              # rear face of the foot block (tab seat)
 FOOT_X0, FOOT_X1 = -11.6, 22.4
 SOLE_IN = 5.0                        # sole reaches this much further inward than the block
-FOOT_TOP = 17.1
+FOOT_TOP = 17.3
 ROOF_SAG = 0.3                       # headroom for the tunnel roof, a 23 mm bridge, to sag into
 TUNNEL_TOP = SOLE_T + POCKET_W + ROOF_SAG
 
@@ -387,10 +387,12 @@ def foot(side=1):
     # servo tunnel, entered from the back
     xs0 = -SV_AXIS - (POCKET_L - SV_L) / 2
     m -= box(xs0, xs0 + POCKET_L, YB - 0.4, SEAT_Y + 1, SOLE_T, TUNNEL_TOP)
-    # cable window through the inner post
-    win = cs_poly([(YB + 0.5, ANKLE_Z - 2.3), (YB + 8.5, ANKLE_Z - 2.3), (YB + 8.5, ANKLE_Z + 0.5),
+    # cable window through the inner post (reaches down to the floor channel for side-exit FS90 cables)
+    win = cs_poly([(YB + 0.5, SOLE_T - 1.2), (YB + 8.5, SOLE_T - 1.2), (YB + 8.5, ANKLE_Z + 0.5),
                    (YB + 4.5, ANKLE_Z + 4.5), (YB + 0.5, ANKLE_Z + 0.5)])
     m -= ext_x(win, FOOT_X0 - 1, xs0 + 0.1)
+    # floor cable relief channel for side-exit servos (e.g. Feetech FS90, cable facing down)
+    m -= box(xs0 - 0.1, xs0 + POCKET_L - 2.0, YB + 0.5, YB + 8.5, SOLE_T - 1.2, SOLE_T + 0.1)
     # pilot holes for the two servo screws
     for hx in (SV_CEN - SV_HOLE_PITCH / 2, SV_CEN + SV_HOLE_PITCH / 2):
         m -= cyl_y(PILOT_D / 2, SEAT_Y - 6, SEAT_Y + 1, hx, ANKLE_Z, 24)
