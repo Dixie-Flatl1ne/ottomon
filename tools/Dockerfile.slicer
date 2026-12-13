@@ -1,0 +1,5 @@
+# PrusaSlicer in a container, so slicing tests run headless on any host.
+FROM debian:trixie-slim
+RUN apt-get update && apt-get install -y --no-install-recommends prusa-slicer && rm -rf /var/lib/apt/lists/*
+WORKDIR /work
+ENTRYPOINT ["prusa-slicer"]

@@ -1,0 +1,23 @@
+{
+ "source_sha256": "c41bc2199b2643cecafa69374f2a071d5ed1ea29cfeed3582851397cf35f7e11",
+ "envs": {
+  "xiao_esp32s3": {
+   "ok": true,
+   "ram_pct": 15.0,
+   "ram_bytes": 49024,
+   "flash_pct": 29.7,
+   "flash_bytes": 993718,
+   "warnings": 0
+  },
+  "esp32s3_zero": {
+   "ok": true,
+   "ram_pct": 14.9,
+   "ram_bytes": 48924,
+   "flash_pct": 77.3,
+   "flash_bytes": 1012702,
+   "warnings": 0
+  }
+ },
+ "platform": "Espressif 32 (9.0.0)",
+ "arduino_core": "4.40000.0"
+}

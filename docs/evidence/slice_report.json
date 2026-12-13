@@ -1,0 +1,129 @@
+{
+ "body_dome": {
+  "ok": true,
+  "grams": 24.12,
+  "minutes": 102.4,
+  "layers": 285,
+  "messages": [],
+  "support_grams": 0.0,
+  "sha256": "d106d60ae18defe45cfcc770640539e186ed98befb421c4f18822264795ae6f3"
+ },
+ "body_tub": {
+  "ok": true,
+  "grams": 36.14,
+  "minutes": 206.3,
+  "layers": 154,
+  "messages": [],
+  "support_grams": 0.0,
+  "sha256": "b0e2745c9397a961940cb3c6f5ea85ee38ccbae7d9a05e9d0f29704c1f6da641"
+ },
+ "carrier_esp32s3_zero": {
+  "ok": true,
+  "grams": 1.29,
+  "minutes": 10.0,
+  "layers": 20,
+  "messages": [],
+  "support_grams": 0.0,
+  "sha256": "1fb67ee60a9df356af68751931322fab6b27322ac9eb5b8beda3f48c577594df"
+ },
+ "carrier_xiao_esp32s3": {
+  "ok": true,
+  "grams": 1.19,
+  "minutes": 9.3,
+  "layers": 20,
+  "messages": [],
+  "support_grams": 0.0,
+  "sha256": "25d85c3ea6e64d796ae93b9e080297457d111f83f00739dca09f36946eaaec34"
+ },
+ "ear_left": {
+  "ok": true,
+  "grams": 1.33,
+  "minutes": 8.4,
+  "layers": 20,
+  "messages": [],
+  "support_grams": 0.0,
+  "sha256": "60c71b39a91ffc12fe8c9d516ebee9ac47552f71c7b8476230cd481de56408a7"
+ },
+ "ear_right": {
+  "ok": true,
+  "grams": 1.33,
+  "minutes": 8.4,
+  "layers": 20,
+  "messages": [],
+  "support_grams": 0.0,
+  "sha256": "a248bc2b865c7ac86f45c3a8c17bdc1a22f257dcbf5c2fe7b69bc6182ab338bd"
+ },
+ "eye_inlay": {
+  "ok": true,
+  "grams": 0.11,
+  "minutes": 0.9,
+  "layers": 3,
+  "messages": [],
+  "support_grams": 0.0,
+  "sha256": "551bf2bbea00333b9bed154db6b5597902ddfa60ec61c91defab51e294728aee"
+ },
+ "fit_coupon": {
+  "ok": true,
+  "grams": 5.52,
+  "minutes": 34.1,
+  "layers": 30,
+  "messages": [],
+  "support_grams": 0.0,
+  "sha256": "47a69c54d6d20c2e10572cc9d511df7f163d1f5aea80eb3898bd5fccc26815e1"
+ },
+ "foot_left": {
+  "ok": true,
+  "grams": 10.38,
+  "minutes": 65.5,
+  "layers": 86,
+  "messages": [
+   "print warning: Detected print stability issues:",
+   "foot_left.stl",
+   "Long bridging extrusions",
+   "Consider enabling supports."
+  ],
+  "support_grams": 0.0,
+  "sha256": "b09e7a60929e458c65c17294e2ff4e45c2b670fc1660cdaa2da420bd9112811f"
+ },
+ "foot_right": {
+  "ok": true,
+  "grams": 10.4,
+  "minutes": 65.4,
+  "layers": 86,
+  "messages": [
+   "print warning: Detected print stability issues:",
+   "foot_right.stl",
+   "Long bridging extrusions",
+   "Consider enabling supports."
+  ],
+  "support_grams": 0.0,
+  "sha256": "1f340bd9e44939293746d70ebaee85c2ff09460b606f11dcbdad9e0d4778374b"
+ },
+ "leg_left": {
+  "ok": true,
+  "grams": 2.64,
+  "minutes": 22.5,
+  "layers": 114,
+  "messages": [],
+  "support_grams": 0.0,
+  "sha256": "e2f882ed6971ad8920eb26d043836ce462b405f2c31a5e546344f2e4cc6b4ba5"
+ },
+ "leg_right": {
+  "ok": true,
+  "grams": 2.64,
+  "minutes": 22.8,
+  "layers": 114,
+  "messages": [],
+  "support_grams": 0.0,
+  "sha256": "f814559e64770c3b22efac2aa669ae7156328019b0afa8fe18ca50527e9d7c93"
+ },
+ "tail": {
+  "ok": true,
+  "grams": 0.98,
+  "minutes": 6.0,
+  "layers": 25,
+  "messages": [],
+  "support_grams": 0.0,
+  "sha256": "ee470b84b8a7126720365a07a9ab3f38132c9e73475243dc7ba54d9ef6d78909"
+ }
+}
