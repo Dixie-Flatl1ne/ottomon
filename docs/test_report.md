@@ -11,8 +11,8 @@
 | body_dome.stl | pass | watertight=True bodies=1 vol=19.78 cm3 size=83.7x79.0x57.0 mm |
 | leg_left.stl | pass | watertight=True bodies=1 vol=2.63 cm3 size=26.7x26.1x22.8 mm |
 | leg_right.stl | pass | watertight=True bodies=1 vol=2.63 cm3 size=26.7x26.1x22.8 mm |
-| foot_left.stl | pass | watertight=True bodies=1 vol=11.75 cm3 size=39.0x51.7x17.3 mm |
-| foot_right.stl | pass | watertight=True bodies=1 vol=11.75 cm3 size=39.0x51.7x17.3 mm |
+| foot_left.stl | pass | watertight=True bodies=1 vol=11.52 cm3 size=39.0x51.7x17.3 mm |
+| foot_right.stl | pass | watertight=True bodies=1 vol=11.52 cm3 size=39.0x51.7x17.3 mm |
 | ear_left.stl | pass | watertight=True bodies=1 vol=1.34 cm3 size=16.0x38.7x4.0 mm |
 | ear_right.stl | pass | watertight=True bodies=1 vol=1.34 cm3 size=16.0x38.7x4.0 mm |
 | tail.stl | pass | watertight=True bodies=1 vol=1.17 cm3 size=15.3x24.3x5.0 mm |
@@ -83,13 +83,13 @@
 
 | check | result | measured |
 |---|---|---|
-| xiao_esp32s3: carrier and board fit | pass | overlaps 0.000 mm3, drop-in overlap 0.000 mm3, carrier-to-dome gap 0.88 mm |
+| xiao_esp32s3: carrier and board fit | pass | overlaps 0.000 mm3, drop-in overlap 0.000 mm3, carrier-to-dome gap 3.73 mm |
 | xiao_esp32s3: board 0.2 mm oversize still drops in | pass | overlap 0.000 mm3 |
 | xiao_esp32s3: USB-C plug (12.5 x 6.8 mm overmould) reaches the socket | pass | overlap 0.000 mm3, plug stops 0.3 mm from the socket face |
-| esp32s3_zero: carrier and board fit | pass | overlaps 0.000 mm3, drop-in overlap 0.000 mm3, carrier-to-dome gap 0.85 mm |
+| esp32s3_zero: carrier and board fit | pass | overlaps 0.000 mm3, drop-in overlap 0.000 mm3, carrier-to-dome gap 3.71 mm |
 | esp32s3_zero: board 0.2 mm oversize still drops in | pass | overlap 0.000 mm3 |
 | esp32s3_zero: USB-C plug (12.5 x 6.8 mm overmould) reaches the socket | pass | overlap 0.000 mm3, plug stops 0.3 mm from the socket face |
-| carrier is keyed to the deck | pass | blocked after 0.6 mm fore-aft (1.94 mm3) and 0.5 mm sideways (7.95 mm3) |
+| carrier is keyed to the deck | pass | blocked after 0.6 mm fore-aft (1.94 mm3) and 0.5 mm sideways (7.52 mm3) |
 | battery bay takes a 25 x 35 x 10 mm LiPo | pass | overlap 0.000 mm3, bay 25.3 wide, 20.9 high |
 | battery slides in under the deck | pass | worst overlap 0.000 mm3 over 38 positions, tilting over the bay's front edge |
 
@@ -123,8 +123,8 @@
 
 | check | result | measured |
 |---|---|---|
-| standing, with battery | pass | mass 156 g, centre of mass x=-0.0 y=-1.2 z=36.3 mm, 25.2 mm inside the footprint, tips at 35 deg |
-| standing, USB powered, no battery | pass | mass 141 g, centre of mass x=-0.0 y=-1.9 z=36.6 mm, 25.8 mm inside the footprint, tips at 35 deg |
+| standing, with battery | pass | mass 156 g, centre of mass x=-0.0 y=-1.3 z=36.4 mm, 25.3 mm inside the footprint, tips at 35 deg |
+| standing, USB powered, no battery | pass | mass 141 g, centre of mass x=-0.0 y=-2.0 z=36.6 mm, 25.7 mm inside the footprint, tips at 35 deg |
 | on one foot, ankles at 15 deg | pass | centre of mass 3.6 mm inside the stance sole, other foot 10.9 mm off the ground |
 | on one foot, ankles at 20 deg | pass | centre of mass 6.5 mm inside the stance sole, other foot 14.4 mm off the ground |
 | on one foot, ankles at 25 deg | pass | centre of mass 9.5 mm inside the stance sole, other foot 17.7 mm off the ground |

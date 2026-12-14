@@ -11,7 +11,7 @@
  "body_tub": {
   "ok": true,
   "grams": 36.06,
-  "minutes": 204.4,
+  "minutes": 204.5,
   "layers": 154,
   "messages": [],
   "support_grams": 0.0,
@@ -24,16 +24,16 @@
   "layers": 20,
   "messages": [],
   "support_grams": 0.0,
-  "sha256": "1fb67ee60a9df356af68751931322fab6b27322ac9eb5b8beda3f48c577594df"
+  "sha256": "c7aee9080b90b101a558449d655e757f8c6de68f7c486a3c0ac4b4e7f820fed9"
  },
  "carrier_xiao_esp32s3": {
   "ok": true,
   "grams": 1.19,
-  "minutes": 9.3,
+  "minutes": 9.4,
   "layers": 20,
   "messages": [],
   "support_grams": 0.0,
-  "sha256": "25d85c3ea6e64d796ae93b9e080297457d111f83f00739dca09f36946eaaec34"
+  "sha256": "23ace2369778d9ad411c2e64aa7e19b50e1c3b090b24e22b5b90b4519d46bff8"
  },
  "ear_left": {
   "ok": true,
@@ -73,8 +73,8 @@
  },
  "foot_left": {
   "ok": true,
-  "grams": 10.11,
-  "minutes": 65.2,
+  "grams": 9.94,
+  "minutes": 64.4,
   "layers": 86,
   "messages": [
    "print warning: Detected print stability issues:",
@@ -83,12 +83,12 @@
    "Consider enabling supports."
   ],
   "support_grams": 0.0,
-  "sha256": "ed023a10bfc3d98e80014c4e64dbfb11293227973fa91550c315b1e83bcaea07"
+  "sha256": "5d920ac9b1a24ce7511bd5d3916f986ffc0b1be789d915664c766cd6e33728ce"
  },
  "foot_right": {
   "ok": true,
-  "grams": 10.11,
-  "minutes": 65.3,
+  "grams": 9.94,
+  "minutes": 64.2,
   "layers": 86,
   "messages": [
    "print warning: Detected print stability issues:",
@@ -97,7 +97,7 @@
    "Consider enabling supports."
   ],
   "support_grams": 0.0,
-  "sha256": "772f45003a12bc27e3a597dce7501dbda29165c4b4d566f731ffb3db26e4648b"
+  "sha256": "5db4196cbcd20d8976af5e39550ec6382053e2cb3f43a6d695770f455b589ef1"
  },
  "leg_left": {
   "ok": true,
@@ -111,7 +111,7 @@
  "leg_right": {
   "ok": true,
   "grams": 2.64,
-  "minutes": 22.8,
+  "minutes": 22.7,
   "layers": 114,
   "messages": [],
   "support_grams": 0.0,

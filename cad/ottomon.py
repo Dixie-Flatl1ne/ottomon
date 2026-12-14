@@ -96,7 +96,7 @@ LIP_T = 1.6
 LIP_CLR = 0.2
 USB_HW = 6.8
 
-PCB_REAR_Y = 29.8
+PCB_REAR_Y = 26.8
 CARRIER_T = 1.6
 
 EYE_X, EYE_Z, EYE_A, EYE_B, EYE_D = 13.5, 72.0, 6.2, 8.6, 0.8
@@ -387,12 +387,12 @@ def foot(side=1):
     # servo tunnel, entered from the back
     xs0 = -SV_AXIS - (POCKET_L - SV_L) / 2
     m -= box(xs0, xs0 + POCKET_L, YB - 0.4, SEAT_Y + 1, SOLE_T, TUNNEL_TOP)
-    # cable window through the inner post (reaches down to the floor channel for side-exit FS90 cables)
-    win = cs_poly([(YB + 0.5, SOLE_T - 1.2), (YB + 8.5, SOLE_T - 1.2), (YB + 8.5, ANKLE_Z + 0.5),
-                   (YB + 4.5, ANKLE_Z + 4.5), (YB + 0.5, ANKLE_Z + 0.5)])
+    # cable window through the inner post (9.6 mm wide so an 8 mm 3-pin servo connector passes without de-pinning)
+    win = cs_poly([(YB - 0.2, SOLE_T - 1.5), (YB + 9.4, SOLE_T - 1.5), (YB + 9.4, ANKLE_Z + 0.5),
+                   (YB + 4.6, ANKLE_Z + 5.3), (YB - 0.2, ANKLE_Z + 0.5)])
     m -= ext_x(win, FOOT_X0 - 1, xs0 + 0.1)
-    # floor cable relief channel for side-exit servos (e.g. Feetech FS90, cable facing down)
-    m -= box(xs0 - 0.1, xs0 + POCKET_L - 2.0, YB + 0.5, YB + 8.5, SOLE_T - 1.2, SOLE_T + 0.1)
+    # floor cable relief channel for side-exit servos (e.g. Feetech FS90, cable facing down; 1.5 mm deep)
+    m -= box(xs0 - 0.1, xs0 + POCKET_L - 2.0, YB - 0.2, YB + 9.4, SOLE_T - 1.5, SOLE_T + 0.1)
     # pilot holes for the two servo screws
     for hx in (SV_CEN - SV_HOLE_PITCH / 2, SV_CEN + SV_HOLE_PITCH / 2):
         m -= cyl_y(PILOT_D / 2, SEAT_Y - 6, SEAT_Y + 1, hx, ANKLE_Z, 24)
@@ -600,8 +600,8 @@ def carrier(board):
     y1 = PCB_REAR_Y + 0.15
     y0 = PCB_REAR_Y - blen - 0.15
     z0, zp, zw = ZS, ZS + CARRIER_T, ZS + CARRIER_T + 2.4
-    m = box(-(BAY_HW - 0.2), BAY_HW - 0.2, y0 - 1.4, 29.0, z0, zp)
-    m += box(-hw - 1.2, hw + 1.2, 28.0, y1 + 1.3, z0, zp)     # narrow tail clears the lip
+    m = box(-(BAY_HW - 0.2), BAY_HW - 0.2, y0 - 1.4, y1 - 1.0, z0, zp)
+    m += box(-hw - 1.2, hw + 1.2, y1 - 2.0, y1 + 1.3, z0, zp)     # narrow tail clears the lip
     # ears that drop into the rail notches
     m += box(-(BAY_HW + WALL_T - 0.15), BAY_HW + WALL_T - 0.15, 13.25, 17.75, z0, z0 + RAIL_H)
     # slots under the header rows (2.54 mm headers, rows 15.24 mm apart)
